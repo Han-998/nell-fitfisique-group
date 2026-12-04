@@ -2470,5 +2470,78 @@
   "class": "Stamina and Strength Workout for Women Over Forty",
   "note": "Nell, lying scissor kicks",
   "ok": true
+ },
+ {
+  "move": "Ski Jumps",
+  "file": "ski_jumps.gif",
+  "video": "rMy8UKVpo7Q",
+  "t": [
+   401.5,
+   404.0
+  ],
+  "class": "30 Minute No Equipment Workout At Home For Women Over 50",
+  "note": "Nell (home video): side-to-side jump touching the floor, one left + right rep",
+  "ok": true
+ },
+ {
+  "move": "High Plank Knee to Elbow",
+  "file": "high_plank_knee_to_elbow.gif",
+  "video": "ET3b8KtQxX0",
+  "t": [
+   1170.6,
+   1172.7
+  ],
+  "class": "Cardio Exercises for Women Over 40",
+  "note": "Nell, side view: high plank, each knee to the elbow",
+  "ok": true
+ },
+ {
+  "move": "Forward / Back Lunges",
+  "file": "forward_back_lunges.gif",
+  "video": "zFbuCL5TGSg",
+  "t": [
+   1471.75,
+   1475.6
+  ],
+  "class": "Heavy Weights Workout For Mature Women Lose the Flab",
+  "note": "Nell with dumbbells: forward lunge then back lunge without touching down in the middle",
+  "ok": true
+ },
+ {
+  "move": "Running on the Spot",
+  "file": "running_on_the_spot.gif",
+  "video": "RbvPhjCNCwE",
+  "t": [
+   548.45,
+   549.6
+  ],
+  "class": "Body Weight Fitness Cardio Workout",
+  "note": "Nell, outdoors: two running steps on the spot",
+  "ok": true
+ },
+ {
+  "move": "Drop Push Ups",
+  "file": "drop_push_ups.gif",
+  "video": "USwq8D4rDEQ",
+  "t": [
+   32.9,
+   36.3
+  ],
+  "class": "Cardio fitness 29th March 2026",
+  "note": "class member: drop to the floor, push back up; small caption at the start",
+  "ok": true,
+  "by": "class"
+ },
+ {
+  "move": "Band Side Steps",
+  "file": "band_side_steps.gif",
+  "video": "b5G_ON5ER2s",
+  "t": [
+   8.0,
+   13.9
+  ],
+  "class": "Demo: Side steps with resistance band",
+  "note": "Nell, outdoors: squat-stance side steps with a band",
+  "ok": true
  }
 ]
