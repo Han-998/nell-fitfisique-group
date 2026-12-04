@@ -1919,5 +1919,556 @@
   "class": "Week 6 Fun Workout with Games",
   "note": "Nell: burpee on the step, jump up on top",
   "ok": true
+ },
+ {
+  "move": "Russian Twist",
+  "file": "russian_twist_3.gif",
+  "video": "dieRfHT4lgI",
+  "t": [
+   52.6,
+   55.9
+  ],
+  "class": "Week 8 Upper Body Conditioning",
+  "note": "Class members (not Nell)",
+  "ok": true,
+  "by": "class"
+ },
+ {
+  "move": "Plank Toe Touches",
+  "file": "plank_toe_touches_4.gif",
+  "video": "dieRfHT4lgI",
+  "t": [
+   19.8,
+   23.7
+  ],
+  "class": "Week 8 Upper Body Conditioning",
+  "note": "Class member (not Nell); two toe touches, slowed",
+  "ok": true,
+  "by": "class"
+ },
+ {
+  "move": "Plank Hold",
+  "file": "plank_hold.gif",
+  "video": "YfkcptuzWpw",
+  "t": [
+   282.4,
+   284.8
+  ],
+  "class": "Week 3 Strength & Conditioning with core",
+  "ok": true
+ },
+ {
+  "move": "DB Side to Overhead Raises",
+  "file": "db_side_to_overhead_raises.gif",
+  "video": "ZMkVQUndqRo",
+  "t": [
+   85.5,
+   87.25
+  ],
+  "class": "Week 14 Upper Body & Core",
+  "note": "Class members (not Nell)",
+  "ok": true,
+  "by": "class"
+ },
+ {
+  "move": "Plank DB Push-Pull",
+  "file": "plank_db_push_pull.gif",
+  "video": "ZMkVQUndqRo",
+  "t": [
+   33.5,
+   36.2
+  ],
+  "class": "Week 14 Upper Body & Core",
+  "note": "Class members (not Nell)",
+  "ok": true,
+  "by": "class"
+ },
+ {
+  "move": "KB Wood Chops",
+  "file": "kb_wood_chops.gif",
+  "video": "zBN1oqZTaYo",
+  "t": [
+   242.2,
+   245.4
+  ],
+  "class": "Week 3 Bootcamp",
+  "note": "Nell: squat with wood chop",
+  "ok": true
+ },
+ {
+  "move": "Sit Up to Stand Up",
+  "file": "sit_up_to_stand_up.gif",
+  "video": "zBN1oqZTaYo",
+  "t": [
+   74.0,
+   78.3
+  ],
+  "class": "Week 3 Bootcamp",
+  "note": "Nell, with medicine ball",
+  "ok": true
+ },
+ {
+  "move": "Pulse Split Squats",
+  "file": "pulse_split_squats.gif",
+  "video": "YhKRm_asI4Y",
+  "t": [
+   212.0,
+   216.2
+  ],
+  "class": "Week 3 Lower Body Strength",
+  "note": "Nell",
+  "ok": true
+ },
+ {
+  "move": "Alternating Side Squats",
+  "file": "side_squats.gif",
+  "video": "UWBJ_ATjePc",
+  "t": [
+   59.3,
+   63.7
+  ],
+  "class": "Week 2 Lower Body Strength",
+  "note": "Nell, dumbbell side squats",
+  "ok": true
+ },
+ {
+  "move": "Plank Leg Pull Through",
+  "file": "plank_leg_pull_through_4.gif",
+  "video": "kJygHphdQDY",
+  "t": [
+   225.8,
+   234.8
+  ],
+  "class": "Week 1 Full Body Strength",
+  "note": "Nell: whole move, kneeling back to kneeling",
+  "ok": true
+ },
+ {
+  "move": "Jump Burpees",
+  "file": "jump_burpees_2.gif",
+  "video": "5jD3e4wr2wU",
+  "t": [
+   39.2,
+   42.8
+  ],
+  "class": "Week 2 Outdoor Training",
+  "note": "Nell: step jump burpee",
+  "ok": true
+ },
+ {
+  "move": "Band Hip Abduction",
+  "file": "band_hip_abduction_3.gif",
+  "video": "wX_EOB09hcA",
+  "t": [
+   185.4,
+   189.9
+  ],
+  "class": "Tabata 19 Aug",
+  "note": "Nell: glute bridge with band abductor pulses, longer",
+  "ok": true
+ },
+ {
+  "move": "Split Squat Hold w/ Front Raise",
+  "file": "split_squat_hold_front_raise_2.gif",
+  "video": "o1rqW4kilF4",
+  "t": [
+   92.8,
+   95.8
+  ],
+  "class": "Tabata 2 Nov",
+  "note": "Class member (not Nell), plate front raise",
+  "ok": true,
+  "by": "class"
+ },
+ {
+  "move": "Vertical Row",
+  "file": "vertical_row_4.gif",
+  "video": "eatX6mWh2YQ",
+  "t": [
+   155.7,
+   158.3
+  ],
+  "class": "Week 2 Full Body Strength",
+  "note": "Nell: plate-loaded row machine, vertical grip; second rep, chest on the pad",
+  "ok": true
+ },
+ {
+  "move": "Leg Extensions",
+  "file": "leg_extensions_2.gif",
+  "video": "B2u-UEA_W7I",
+  "t": [
+   7.0,
+   9.3
+  ],
+  "class": "Demo: Leg Extensions",
+  "note": "Nell demo video (head out of frame)",
+  "ok": true
+ },
+ {
+  "move": "Squat w/ Reverse Lunge",
+  "file": "squat_w_reverse_lunge_2.gif",
+  "video": "qxVVEWCyk8I",
+  "t": [
+   5.2,
+   9.0
+  ],
+  "class": "Demo: Squats with Reverse Lunges",
+  "note": "Nell demo video, dumbbells",
+  "ok": true
+ },
+ {
+  "move": "Tricep Kick Backs",
+  "file": "tricep_kick_backs_2.gif",
+  "video": "PWo5k03pACg",
+  "t": [
+   8.1,
+   10.3
+  ],
+  "class": "Demo: Tricep Kick Backs",
+  "note": "Nell demo video",
+  "ok": true
+ },
+ {
+  "move": "Leg Lifts",
+  "file": "leg_lifts_2.gif",
+  "video": "6-O2PL2eBd8",
+  "t": [
+   6.9,
+   10.7
+  ],
+  "class": "Demo: Lying Leg Raises",
+  "note": "Nell demo video, low angle",
+  "ok": true
+ },
+ {
+  "move": "Smith Squats",
+  "file": "smith_squats_2.gif",
+  "video": "y0j9Zcv75Ic",
+  "t": [
+   35.8,
+   38.8
+  ],
+  "class": "Demo: Smith Squats",
+  "note": "Demo video, view from behind",
+  "ok": true
+ },
+ {
+  "move": "Plate Shoulder Press",
+  "file": "plate_shoulder_press_2.gif",
+  "video": "SdYPEISifKs",
+  "t": [
+   6.6,
+   9.5
+  ],
+  "class": "Demo: Plate Weighted Shoulder Press",
+  "note": "Nell demo video, plate-loaded machine",
+  "ok": true
+ },
+ {
+  "move": "Chest Flyes w/ Crunch",
+  "file": "chest_flyes_w_crunch_2.gif",
+  "video": "IFgUC_v9W8A",
+  "t": [
+   4.5,
+   8.8
+  ],
+  "class": "Demo: DB Flye with a sit up",
+  "note": "PT client (not Nell)",
+  "ok": true,
+  "by": "class"
+ },
+ {
+  "move": "Heel Elevated Squats",
+  "file": "elevated_goblet_squats_2.gif",
+  "video": "hB5hoPPXYbs",
+  "t": [
+   30.2,
+   33.3
+  ],
+  "class": "Demo: Elevated Goblet Squat",
+  "note": "Nell demo video (head out of frame at the top)",
+  "ok": true
+ },
+ {
+  "move": "MB Squats",
+  "file": "mb_squats_2.gif",
+  "video": "eYcMPWF_jaI",
+  "t": [
+   1.6,
+   4.4
+  ],
+  "class": "Demo: Medicine Ball Squats",
+  "note": "PT client (not Nell), squat down to the ball",
+  "ok": true,
+  "by": "class"
+ },
+ {
+  "move": "Sumo Deadlifts",
+  "file": "sumo_deadlifts.gif",
+  "video": "vkNPXY05Rg8",
+  "t": [
+   21.3,
+   26.1
+  ],
+  "class": "Demo: Sumo Deadlift",
+  "note": "Nell demo video, one full rep",
+  "ok": true
+ },
+ {
+  "move": "Squat w/ Curtsy",
+  "file": "squat_w_curtsy.gif",
+  "video": "8F4QpAfbmLU",
+  "t": [
+   3.3,
+   7.4
+  ],
+  "class": "Demo: Squat with a curtsy",
+  "note": "PT client (not Nell): squat, curtsy, squat",
+  "ok": true,
+  "by": "class"
+ },
+ {
+  "move": "Half Burpees",
+  "file": "half_burpees.gif",
+  "video": "P-3ZdZF1WDE",
+  "t": [
+   9.75,
+   12.3
+  ],
+  "class": "Demo: Partial Burpee with Jess",
+  "note": "Jess (not Nell): stand, jump back, jump in, stand (knee jump cut off)",
+  "ok": true,
+  "by": "class"
+ },
+ {
+  "move": "RB Pull Aparts",
+  "file": "rb_pull_aparts.gif",
+  "video": "IZTX9emMhDM",
+  "t": [
+   6.4,
+   8.95
+  ],
+  "class": "Demo: Resistance Band Pull Aparts",
+  "note": "Nell demo video, wide to narrow to wide",
+  "ok": true
+ },
+ {
+  "move": "Lying Back Extensions",
+  "file": "lying_back_extensions.gif",
+  "video": "_sI-tetm_aI",
+  "t": [
+   3.5,
+   9.1
+  ],
+  "class": "Demo: Back Extensions",
+  "note": "Nell demo video, floor, two reps",
+  "ok": true
+ },
+ {
+  "move": "Barbell Bicep Curls",
+  "file": "barbell_bicep_curls_nell.gif",
+  "video": "LXjcybw8Lgw",
+  "t": [
+   2.9,
+   5.1
+  ],
+  "class": "Demo: Barbell Bicep Curls with Nell",
+  "note": "Nell demo, side view, one rep",
+  "ok": true
+ },
+ {
+  "move": "Deadbugs",
+  "file": "deadbugs_nell.gif",
+  "video": "L_gSU8l2RT0",
+  "t": [
+   2.8,
+   7.0
+  ],
+  "class": "Demo: Deadbugs",
+  "note": "Probably Nell (face hidden), both sides",
+  "ok": true
+ },
+ {
+  "move": "Cable Face Pulls",
+  "file": "cable_face_pulls_nell.gif",
+  "video": "Z6ZQOqS-g-w",
+  "t": [
+   9.0,
+   12.9
+  ],
+  "class": "Demo: Standing Cable Face Pulls",
+  "note": "Nell demo, one rep",
+  "ok": true
+ },
+ {
+  "move": "Incline DB Bench Press",
+  "file": "incline_db_bench_press_nell.gif",
+  "video": "IiCFg_JXl2g",
+  "t": [
+   12.3,
+   15.6
+  ],
+  "class": "Demo: DB Incline Bench Press",
+  "note": "Nell demo, one rep",
+  "ok": true
+ },
+ {
+  "move": "Russian Twist",
+  "file": "russian_twist_nell.gif",
+  "video": "jUtdEPcn0sU",
+  "t": [
+   15.3,
+   17.8
+  ],
+  "class": "Demo: Russian Twist, Sit up with a Press",
+  "note": "Nell demo with plate, one twist each side",
+  "ok": true
+ },
+ {
+  "move": "Sit Up w/ Press",
+  "file": "sit_up_w_press_nell.gif",
+  "video": "jUtdEPcn0sU",
+  "t": [
+   24.3,
+   27.7
+  ],
+  "class": "Demo: Russian Twist, Sit up with a Press",
+  "note": "Nell demo with plate, lying to press to lying",
+  "ok": true
+ },
+ {
+  "move": "Sit Up to Overhead Press",
+  "file": "sit_up_w_press_nell.gif",
+  "video": "jUtdEPcn0sU",
+  "t": [
+   24.3,
+   27.7
+  ],
+  "class": "Demo: Russian Twist, Sit up with a Press",
+  "note": "Nell demo with plate, lying to press to lying",
+  "ok": true
+ },
+ {
+  "move": "Band Fire Hydrant into Donkey Kick",
+  "file": "band_fire_hydrant_donkey_kick_3.gif",
+  "video": "HlXJCAB4p5c",
+  "t": [
+   7.9,
+   21.4
+  ],
+  "class": "Demo: Resistance Band Fire Hydrants into Donkey Kicks",
+  "note": "Nell (home video): fire hydrant clip (7.9-11.2 s) joined with donkey kick clip (18.9-21.4 s)",
+  "ok": false
+ },
+ {
+  "move": "Glute Extensions",
+  "file": "glute_extensions.gif",
+  "video": "KwAL9rS_PN8",
+  "t": [
+   11.3,
+   15.2
+  ],
+  "class": "Demo: Glute Hyper-Extension",
+  "note": "Filmed from behind, person not identifiable; one rep",
+  "ok": true
+ },
+ {
+  "move": "Squat w/ Throw Up",
+  "file": "squat_w_throw_up.gif",
+  "video": "acjMeEb22TE",
+  "t": [
+   1570.7,
+   1574.9
+  ],
+  "class": "Cardio To Blast Fat with Nell",
+  "note": "Nell, med ball squat and throw up, two reps",
+  "ok": true
+ },
+ {
+  "move": "Squat w/ MB Throw Up",
+  "file": "squat_w_throw_up.gif",
+  "video": "acjMeEb22TE",
+  "t": [
+   1570.7,
+   1574.9
+  ],
+  "class": "Cardio To Blast Fat with Nell",
+  "note": "Nell, med ball squat and throw up, two reps",
+  "ok": true
+ },
+ {
+  "move": "Squat Row",
+  "file": "squat_row.gif",
+  "video": "tlMQr-DBDS0",
+  "t": [
+   3.4,
+   6.2
+  ],
+  "class": "Demo: Cable Squat Row",
+  "note": "Nell demo, squat then row",
+  "ok": true
+ },
+ {
+  "move": "Single Leg Press",
+  "file": "single_leg_press.gif",
+  "video": "cVCpsD1vM2M",
+  "t": [
+   23.2,
+   25.6
+  ],
+  "class": "Demo: Leg Press into Single Leg Press",
+  "note": "Nell demo, one rep",
+  "ok": true
+ },
+ {
+  "move": "KB RDLs w/ Row",
+  "file": "kb_rdls_w_row.gif",
+  "video": "qhnORdVokE4",
+  "t": [
+   5.8,
+   9.1
+  ],
+  "class": "9th April Workout",
+  "note": "Class member (not Nell): bent row, lower, stand",
+  "ok": true,
+  "by": "class"
+ },
+ {
+  "move": "KB RDLs into Row",
+  "file": "kb_rdls_w_row.gif",
+  "video": "qhnORdVokE4",
+  "t": [
+   5.8,
+   9.1
+  ],
+  "class": "9th April Workout",
+  "note": "Class member (not Nell): bent row, lower, stand",
+  "ok": true,
+  "by": "class"
+ },
+ {
+  "move": "RDLs into a Row",
+  "file": "kb_rdls_w_row.gif",
+  "video": "qhnORdVokE4",
+  "t": [
+   5.8,
+   9.1
+  ],
+  "class": "9th April Workout",
+  "note": "Class member (not Nell): bent row, lower, stand",
+  "ok": true,
+  "by": "class"
+ },
+ {
+  "move": "Scissors",
+  "file": "scissors.gif",
+  "video": "VrhuN8Rm7rg",
+  "t": [
+   1477.9,
+   1480.2
+  ],
+  "class": "Stamina and Strength Workout for Women Over Forty",
+  "note": "Nell, lying scissor kicks",
+  "ok": true
  }
 ]
