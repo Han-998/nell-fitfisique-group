@@ -1859,5 +1859,65 @@
   "note": "Class member running up the stairs (not Nell)",
   "ok": true,
   "by": "class"
+ },
+ {
+  "move": "Star Jumps",
+  "file": "star_jumps.gif",
+  "video": "Us_NidojVSw",
+  "t": [
+   290.4,
+   292.8
+  ],
+  "class": "Strength & Conditioning (Tabata)",
+  "note": "Nell",
+  "ok": true
+ },
+ {
+  "move": "Bench Front Raises",
+  "file": "bench_front_raises.gif",
+  "video": "nRWlANnYWyo",
+  "t": [
+   162.1,
+   164.6
+  ],
+  "class": "Week 2 Upper Body Strength",
+  "note": "Nell on incline bench, DB front raise (caption 'Bench Front Raises'; program lists 'Bench Front Rows')",
+  "ok": true
+ },
+ {
+  "move": "Broad Jump Burpees",
+  "file": "broad_jump_burpees.gif",
+  "video": "rUf5MF8qRfQ",
+  "t": [
+   178.0,
+   180.55
+  ],
+  "class": "Week 2 Bootcamp",
+  "note": "Nell outdoors: burpee then jump forward",
+  "ok": true
+ },
+ {
+  "move": "Reverse Lunges w/ Press",
+  "file": "reverse_lunges_w_press.gif",
+  "video": "I5oEeiRDRHM",
+  "t": [
+   195.6,
+   197.4
+  ],
+  "class": "Week 5 Bootcamp",
+  "note": "Nell with kettlebell: reverse lunge, stand, press overhead",
+  "ok": true
+ },
+ {
+  "move": "Box Jump Burpees",
+  "file": "box_jump_burpees.gif",
+  "video": "jEC3iOlZVvA",
+  "t": [
+   243.9,
+   246.15
+  ],
+  "class": "Week 6 Fun Workout with Games",
+  "note": "Nell: burpee on the step, jump up on top",
+  "ok": true
  }
 ]
