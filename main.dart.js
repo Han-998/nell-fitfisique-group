@@ -97189,7 +97189,7 @@ q=q==null?l:J.mS(q)
 q=q===!0}q=q?new A.uZ(B.qs,new A.asW(m),B.CN,l):l
 p=A.b([],r)
 o=j.a&&A.bx()==="master"
-if(o)p.push(new A.au(B.e9,A.nB("assets/group/xmas_title.png",B.D,l,l,!1,34,"Merry Christmas",l),l))
+if(o)p.push(new A.au(B.e9,A.nB("assets/group/xmas_title.png",B.D,l,l,!1,50,"Merry Christmas 2026, Happy New Year 2027",l),l))
 if(j.a)p.push(A.eq(!1,B.F,!0,l,A.hR(!1,l,!0,B.ZJ,l,!0,l,l,l,l,l,l,l,l,l,l,new A.asX(m),l,l,l,l,l,l,l),B.w,B.dq,0,l,l,l,l,l,B.ca))
 j=t.lM
 o=t.S
