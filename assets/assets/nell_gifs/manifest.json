@@ -2543,5 +2543,379 @@
   "class": "Demo: Side steps with resistance band",
   "note": "Nell, outdoors: squat-stance side steps with a band",
   "ok": true
+ },
+ {
+  "move": "Knee Tuck Jumps",
+  "file": "drawn30_knee_tuck_jumps.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Star Fish Sit Ups",
+  "file": "drawn30_star_fish_sit_ups_b.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Plank Toe Taps",
+  "file": "drawn30_plank_toe_taps.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Plank Jumps",
+  "file": "drawn30_plank_jumps.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Bicycle Toe Touches",
+  "file": "drawn30_bicycle_toe_touches_b.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Bear Shoulder Taps",
+  "file": "drawn30_bear_shoulder_taps_c.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": false
+ },
+ {
+  "move": "SB Squats",
+  "file": "drawn30_sb_squats.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Jump Steps",
+  "file": "drawn30_jump_steps.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Plank Front Slides",
+  "file": "drawn30_plank_front_slides_b.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "V Bicycles",
+  "file": "drawn30_v_bicycles.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Jumping Jacks",
+  "file": "drawn30_jumping_jacks.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Seated DB Chest Press",
+  "file": "drawn30_seated_db_chest_press.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Lunge to Squat",
+  "file": "drawn30_lunge_to_squat.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Farmer Carry",
+  "file": "drawn30_farmer_carry.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Jump On / Jump Off Squats",
+  "file": "drawn30_jump_on_off_squats.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Double Squat w/ Overhead Press",
+  "file": "drawn30_double_squat_overhead_press.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Power Cleans",
+  "file": "drawn30_power_cleans_b.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Tricep Dips",
+  "file": "drawn30_tricep_dips.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Squat w/ Reverse Lunge w/ Bicep Curls",
+  "file": "drawn30_squat_reverse_lunge_curls.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Squat w/ Side Lunge",
+  "file": "drawn30_squat_side_lunge_b.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Squat w/ Forward Lunge",
+  "file": "drawn30_squat_forward_lunge.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Step Overs",
+  "file": "drawn30_step_overs_c.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": false
+ },
+ {
+  "move": "Walk Out Planks",
+  "file": "drawn30_walk_out_planks_b.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Sit Up w/ Med Ball Throw",
+  "file": "drawn30_sit_up_med_ball_throw_b.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Smith Elevated Lunges",
+  "file": "drawn30_smith_elevated_lunges_b.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Jump Out Burpees on Step",
+  "file": "drawn30_jump_out_burpees_step.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Single Reverse Lunge Pulse",
+  "file": "drawn30_single_reverse_lunge_pulse.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Jump Up to Squat",
+  "file": "drawn30_jump_up_to_squat.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Gutter Jumps",
+  "file": "drawn30_gutter_jumps.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Sand Ball Throw Behind",
+  "file": "drawn30_sand_ball_throw_behind_b.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Sumo Pulse Squats",
+  "file": "drawn30_sumo_pulse_squats.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Broad Jumps",
+  "file": "drawn30_broad_jumps.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Burpee w/ Press",
+  "file": "drawn30_burpee_press.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
+ },
+ {
+  "move": "Sled Pull",
+  "file": "drawn30_sled_pull_b.gif",
+  "video": "",
+  "t": [
+   0,
+   0
+  ],
+  "class": "Drawn mannequin (no Nell video)",
+  "ok": true
  }
 ]
