@@ -2777,7 +2777,7 @@
  },
  {
   "move": "Step Overs",
-  "file": "drawn30_step_overs_d.gif",
+  "file": "drawn30_step_overs_e.gif",
   "video": "",
   "t": [
    0,
@@ -3147,7 +3147,7 @@
    1691.6
   ],
   "class": "Running with Body Weight Exercises",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Run",
@@ -3158,7 +3158,7 @@
    1141.65
   ],
   "class": "Running with Body Weight Exercises",
-  "ok": false
+  "ok": true
  },
  {
   "move": "V Bicycles",
@@ -3169,7 +3169,7 @@
    36.5
   ],
   "class": "Nell's General Program · ABS",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Plank Toe Taps",
@@ -3180,7 +3180,7 @@
    17.72
   ],
   "class": "Nell's General Program · ABS",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Treadmill Run",
@@ -3192,7 +3192,7 @@
   ],
   "class": "1st April 26 sprints",
   "by": "class",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Jump Up to Squat",
@@ -3204,6 +3204,6 @@
   ],
   "class": "Fun small group training",
   "by": "class",
-  "ok": false
+  "ok": true
  }
 ]
