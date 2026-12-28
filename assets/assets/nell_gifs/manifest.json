@@ -2608,7 +2608,7 @@
    0
   ],
   "class": "Drawn mannequin (no Nell video)",
-  "ok": false
+  "ok": true
  },
  {
   "move": "SB Squats",
@@ -2927,7 +2927,7 @@
    23.76
   ],
   "class": "Nell's General Program",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Weighted Press",
@@ -2938,7 +2938,7 @@
    24.42
   ],
   "class": "Nell's General Program",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Lying Leg Curls",
@@ -2949,7 +2949,7 @@
    8.2
   ],
   "class": "Nell's General Program",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Standing Abductors",
@@ -2960,7 +2960,7 @@
    37.15
   ],
   "class": "Nell's General Program",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Seated Weighted Calf Raises",
@@ -2971,7 +2971,7 @@
    12.4
   ],
   "class": "Nell's General Program",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Tricep Rope",
@@ -2982,7 +2982,7 @@
    19.36
   ],
   "class": "Nell's General Program",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Sitting Leg Curls",
@@ -2993,7 +2993,7 @@
    53.95
   ],
   "class": "Nell's General Program",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Standing Calf Raises",
@@ -3004,7 +3004,7 @@
    15.8
   ],
   "class": "Nell's General Program",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Under Over Leg Lifts",
@@ -3015,7 +3015,7 @@
    13.6
   ],
   "class": "Nell's General Program · ABS",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Side to Side Leg Lifts",
@@ -3026,7 +3026,7 @@
    34.1
   ],
   "class": "Nell's General Program · ABS",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Leg Splits",
@@ -3037,7 +3037,7 @@
    44.2
   ],
   "class": "Nell's General Program · ABS",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Plank Knee to Elbow",
@@ -3048,7 +3048,7 @@
    93.0
   ],
   "class": "Nell's General Program · ABS",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Pulse Crunches",
@@ -3059,7 +3059,7 @@
    27.16
   ],
   "class": "Nell's General Program · ABS",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Overhead Cocoons",
@@ -3070,7 +3070,7 @@
    59.82
   ],
   "class": "Nell's General Program · ABS",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Circle Leg Lifts",
@@ -3081,7 +3081,7 @@
    16.72
   ],
   "class": "Nell's General Program · ABS",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Frog Crunches",
@@ -3092,7 +3092,7 @@
    37.98
   ],
   "class": "Nell's General Program · ABS",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Russian Rows",
@@ -3103,7 +3103,7 @@
    53.31
   ],
   "class": "Nell's General Program · ABS",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Thread the Needle",
@@ -3114,7 +3114,7 @@
    74.56
   ],
   "class": "Nell's General Program · ABS",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Russian Bounce",
@@ -3125,7 +3125,7 @@
    80.8
   ],
   "class": "Nell's General Program · ABS",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Hip Touch Then Thread the Needle",
@@ -3136,6 +3136,74 @@
    118.78
   ],
   "class": "Nell's General Program · ABS",
+  "ok": true
+ },
+ {
+  "move": "Jumping Jacks",
+  "file": "jumping_jacks_nell.gif",
+  "video": "cn9BIsJl9nY",
+  "t": [
+   1689.9,
+   1691.6
+  ],
+  "class": "Running with Body Weight Exercises",
+  "ok": false
+ },
+ {
+  "move": "Run",
+  "file": "run_nell.gif",
+  "video": "cn9BIsJl9nY",
+  "t": [
+   1139.85,
+   1141.65
+  ],
+  "class": "Running with Body Weight Exercises",
+  "ok": false
+ },
+ {
+  "move": "V Bicycles",
+  "file": "v_bicycles_nell.gif",
+  "video": "kGAtkZtgC-o",
+  "t": [
+   35.3,
+   36.5
+  ],
+  "class": "Nell's General Program · ABS",
+  "ok": false
+ },
+ {
+  "move": "Plank Toe Taps",
+  "file": "plank_toe_taps_nell.gif",
+  "video": "zp8XkSXQ1ks",
+  "t": [
+   15.68,
+   17.72
+  ],
+  "class": "Nell's General Program · ABS",
+  "ok": false
+ },
+ {
+  "move": "Treadmill Run",
+  "file": "treadmill_run.gif",
+  "video": "puUFVNQtkWU",
+  "t": [
+   28.69,
+   29.88
+  ],
+  "class": "1st April 26 sprints",
+  "by": "class",
+  "ok": false
+ },
+ {
+  "move": "Jump Up to Squat",
+  "file": "jump_up_to_squat.gif",
+  "video": "l2ycudEUjKs",
+  "t": [
+   0.35,
+   1.54
+  ],
+  "class": "Fun small group training",
+  "by": "class",
   "ok": false
  }
 ]
