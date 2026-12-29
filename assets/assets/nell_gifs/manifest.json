@@ -1725,7 +1725,7 @@
   "ok": true
  },
  {
-  "move": "Dumbbell Squats",
+  "move": "DB Squats",
   "file": "squats.gif",
   "video": "ipIHvtWgsaY",
   "t": [
@@ -3205,5 +3205,49 @@
   "class": "Fun small group training",
   "by": "class",
   "ok": true
+ },
+ {
+  "move": "Wide Grip Row",
+  "file": "wide_grip_row.gif",
+  "video": "zUkkQt9jArs",
+  "t": [
+   16.3,
+   18.55
+  ],
+  "class": "Nell's demo: Wide Grip Seated Row",
+  "ok": false
+ },
+ {
+  "move": "Incline DB Row",
+  "file": "incline_db_row.gif",
+  "video": "tjadq6zgNy0",
+  "t": [
+   16.6,
+   18.25
+  ],
+  "class": "Nell's demo: Double Arm Incline Dumbbell Row",
+  "ok": false
+ },
+ {
+  "move": "Cable Lateral Raises",
+  "file": "cable_lateral_raises.gif",
+  "video": "OBlLFyudaHM",
+  "t": [
+   9.55,
+   11.5
+  ],
+  "class": "Nell's demo: Cable Lateral Raises",
+  "ok": false
+ },
+ {
+  "move": "Hammer Curls",
+  "file": "hammer_curls.gif",
+  "video": "gRkWEYAD97c",
+  "t": [
+   12.6,
+   14.25
+  ],
+  "class": "Nell's demo: Hammer Curls",
+  "ok": false
  }
 ]
