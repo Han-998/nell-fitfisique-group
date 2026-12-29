@@ -3215,7 +3215,7 @@
    18.55
   ],
   "class": "Nell's demo: Wide Grip Seated Row",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Incline DB Row",
@@ -3226,7 +3226,7 @@
    18.25
   ],
   "class": "Nell's demo: Double Arm Incline Dumbbell Row",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Cable Lateral Raises",
@@ -3237,7 +3237,7 @@
    11.5
   ],
   "class": "Nell's demo: Cable Lateral Raises",
-  "ok": false
+  "ok": true
  },
  {
   "move": "Hammer Curls",
@@ -3248,6 +3248,6 @@
    14.25
   ],
   "class": "Nell's demo: Hammer Curls",
-  "ok": false
+  "ok": true
  }
 ]
